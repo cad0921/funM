@@ -156,7 +156,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.149",
+          "id": "funm.mods:funm:1.1.150",
           "name": "funM",
           "type": "FabricMod",
           "required": {
@@ -164,9 +164,9 @@
             "def": true
           },
           "artifact": {
-            "size": 51916821,
-            "MD5": "ed8fa167d03920ce909fb631fd827b44",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.149.jar"
+            "size": 51918758,
+            "MD5": "675f5d4a02f67e7bb299a6e4a36f4180",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.150.jar"
           }
         },
         {
