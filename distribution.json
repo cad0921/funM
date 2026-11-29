@@ -93,7 +93,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 3337,
-                "MD5": "892e799f1a82d57fc488971637b0b709",
+                "MD5": "8c39738912ce6681222818490b733e08",
                 "url": "https://cad0921.github.io/funM/versions/fabric-loader-0.20.1-26.3.json"
               }
             }
@@ -156,7 +156,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.144",
+          "id": "funm.mods:funm:1.1.145",
           "name": "funM",
           "type": "FabricMod",
           "required": {
@@ -164,9 +164,9 @@
             "def": true
           },
           "artifact": {
-            "size": 51262105,
-            "MD5": "a516851fa2387bb424b23ecee9e6aefd",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.144.jar"
+            "size": 51909044,
+            "MD5": "e6bcae6c91a7966255bb01abcf783ec8",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.145.jar"
           }
         },
         {
