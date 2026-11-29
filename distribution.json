@@ -156,7 +156,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.132",
+          "id": "funm.mods:funm:1.1.133",
           "name": "funM",
           "type": "FabricMod",
           "required": {
@@ -164,9 +164,9 @@
             "def": true
           },
           "artifact": {
-            "size": 50108817,
-            "MD5": "ce6c7b44db0a867b43e87dd131614a2c",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.132.jar"
+            "size": 50131759,
+            "MD5": "31d03984a0eaa073acf7085057e615f6",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.133.jar"
           }
         },
         {
@@ -234,8 +234,8 @@
             "def": true
           },
           "artifact": {
-            "size": 491304,
-            "MD5": "6860b8a2643ee814c238dd927ff5258e",
+            "size": 491305,
+            "MD5": "467d9f956ca863599a364273d84e9439",
             "path": "shaderpacks/funm-bowl.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-bowl.zip"
           }
@@ -250,7 +250,7 @@
           },
           "artifact": {
             "size": 491290,
-            "MD5": "aa9646a2aeeeb6cb46792e67d659dbb7",
+            "MD5": "24507965e73d0fe71601d0223ff834b5",
             "path": "shaderpacks/funm-golf.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-golf.zip"
           }
@@ -265,7 +265,7 @@
           },
           "artifact": {
             "size": 491373,
-            "MD5": "a83b38ade2beac475d2a9d2dd24cec3f",
+            "MD5": "88a591be86b9fa328e6ccb1a47339513",
             "path": "shaderpacks/funm-haul.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-haul.zip"
           }
@@ -280,7 +280,7 @@
           },
           "artifact": {
             "size": 491260,
-            "MD5": "ffccbfb0343b78b67e3a550edfaedca5",
+            "MD5": "6e6b66e5b8f399eb615c16fa252d54b6",
             "path": "shaderpacks/funm-lobby.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-lobby.zip"
           }
@@ -295,7 +295,7 @@
           },
           "artifact": {
             "size": 491286,
-            "MD5": "3e2e13979437d160696637e6d5ea5e28",
+            "MD5": "1efbed90d3d3e676f70176c114a8951d",
             "path": "shaderpacks/funm-peak.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-peak.zip"
           }
