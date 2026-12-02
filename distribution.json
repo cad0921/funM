@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.178",
+          "id": "funm.mods:funm:1.1.179",
           "name": "funM",
           "type": "FabricMod",
           "required": {
@@ -234,9 +234,9 @@
             "def": true
           },
           "artifact": {
-            "size": 59113070,
-            "MD5": "534ad48113877bae08f4596ed86f4270",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.178.jar"
+            "size": 59581710,
+            "MD5": "1d6ae2805b1429595d85c38c9ad7586a",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.179.jar"
           }
         },
         {
@@ -338,6 +338,21 @@
           }
         },
         {
+          "id": "funm.files:shaderpacks_funm_backrooms_zip:1",
+          "name": "funm-backrooms.zip",
+          "type": "File",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 491395,
+            "MD5": "440ea1df31ce3ee374826885b309e54f",
+            "path": "shaderpacks/funm-backrooms.zip",
+            "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-backrooms.zip"
+          }
+        },
+        {
           "id": "funm.files:shaderpacks_funm_bowl_zip:1",
           "name": "funm-bowl.zip",
           "type": "File",
@@ -346,8 +361,8 @@
             "def": true
           },
           "artifact": {
-            "size": 491305,
-            "MD5": "467d9f956ca863599a364273d84e9439",
+            "size": 491313,
+            "MD5": "bdc9ae490c7167c82aea6c7b4aed6cad",
             "path": "shaderpacks/funm-bowl.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-bowl.zip"
           }
@@ -361,8 +376,8 @@
             "def": true
           },
           "artifact": {
-            "size": 491290,
-            "MD5": "24507965e73d0fe71601d0223ff834b5",
+            "size": 491298,
+            "MD5": "dfb5914a8431436c8738857afe2ea8d6",
             "path": "shaderpacks/funm-golf.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-golf.zip"
           }
@@ -376,8 +391,8 @@
             "def": true
           },
           "artifact": {
-            "size": 491373,
-            "MD5": "88a591be86b9fa328e6ccb1a47339513",
+            "size": 491381,
+            "MD5": "198a18cf307141a0af6f4302111f562b",
             "path": "shaderpacks/funm-haul.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-haul.zip"
           }
@@ -391,8 +406,8 @@
             "def": true
           },
           "artifact": {
-            "size": 491260,
-            "MD5": "6e6b66e5b8f399eb615c16fa252d54b6",
+            "size": 491268,
+            "MD5": "a131baea1eb998fd732fb7d7aabe614c",
             "path": "shaderpacks/funm-lobby.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-lobby.zip"
           }
@@ -406,8 +421,8 @@
             "def": true
           },
           "artifact": {
-            "size": 491286,
-            "MD5": "1efbed90d3d3e676f70176c114a8951d",
+            "size": 491294,
+            "MD5": "c1fb95756e80343c7ea00e4ea7b93328",
             "path": "shaderpacks/funm-peak.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-peak.zip"
           }
