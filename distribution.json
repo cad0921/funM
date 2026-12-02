@@ -100,6 +100,20 @@
           ]
         },
         {
+          "id": "funm.mods:cameraoverhaul:2.1.2-fabric-mc.26.3-plus",
+          "name": "CameraOverhaul",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 137233,
+            "MD5": "0c01bc945d66bbf2e677894e85474107",
+            "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/7MLFDlIG/CameraOverhaul-v2.1.2-fabric%2Bmc%5B26.3-plus%5D.jar"
+          }
+        },
+        {
           "id": "funm.mods:creativecore:2.14.25",
           "name": "CreativeCore",
           "type": "FabricMod",
@@ -142,6 +156,34 @@
           }
         },
         {
+          "id": "funm.mods:presencefootsteps:1.14.2-26.3",
+          "name": "Presence Footsteps",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 5765845,
+            "MD5": "82dcb02ff60fabd72d0f265429700f04",
+            "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/fZEpdGRL/PresenceFootsteps-1.14.2%2B26.3.jar"
+          }
+        },
+        {
+          "id": "funm.mods:cloth-config:26.3.161",
+          "name": "Cloth Config v26.3",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1135028,
+            "MD5": "1dfa0aa1f52b410c86675b6eaefda525",
+            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar"
+          }
+        },
+        {
           "id": "funm.mods:fabric-api:0.165.2-26.3",
           "name": "Fabric API",
           "type": "FabricMod",
@@ -153,6 +195,20 @@
             "size": 1779306,
             "MD5": "fcc8bd0a73978976ecf6a263525f2e54",
             "url": "https://cad0921.github.io/funM/mods/fabric-api-0.165.2-26.3.jar"
+          }
+        },
+        {
+          "id": "funm.mods:firstperson:2.7.3",
+          "name": "FirstPerson",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1526741,
+            "MD5": "f78bd6c9720df327b25c99f83e423ef6",
+            "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/Z05WZTy2/firstperson-fabric-2.7.3-mc26.3.jar"
           }
         },
         {
@@ -198,6 +254,34 @@
           }
         },
         {
+          "id": "funm.mods:lambdynlights:4.13.0-26.3",
+          "name": "LambDynamicLights",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1345715,
+            "MD5": "613e6680a71a0eae85446413367485c7",
+            "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/rylKnJ4M/lambdynamiclights-4.13.0%2B26.3.jar"
+          }
+        },
+        {
+          "id": "funm.mods:notenoughanimations:1.12.7",
+          "name": "NotEnoughAnimations",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1866974,
+            "MD5": "7684c59940a90fe468cd8da8e5024f39",
+            "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/bznXVEiI/notenoughanimations-fabric-1.12.7-mc26.3.jar"
+          }
+        },
+        {
           "id": "funm.mods:sodium:0.9.2-mc26.3",
           "name": "Sodium",
           "type": "FabricMod",
@@ -209,6 +293,20 @@
             "size": 1908068,
             "MD5": "cdb88a33f405f700021f24274e2ab852",
             "url": "https://cad0921.github.io/funM/mods/sodium-0.9.2-mc26.3.jar"
+          }
+        },
+        {
+          "id": "funm.mods:sound_physics_remastered:1.5.4-26.3",
+          "name": "Sound Physics Remastered",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 205629,
+            "MD5": "bd7da38394dc263c17863e94be6368ae",
+            "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/29UOgzLw/sound-physics-remastered-fabric-1.5.4%2B26.3.jar"
           }
         },
         {
