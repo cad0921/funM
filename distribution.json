@@ -184,6 +184,20 @@
           }
         },
         {
+          "id": "funm.mods:entityculling:1.12.2",
+          "name": "EntityCulling",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 1522839,
+            "MD5": "9c531d2f03ddd2abda70eee57a1b29a0",
+            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar"
+          }
+        },
+        {
           "id": "funm.mods:fabric-api:0.165.2-26.3",
           "name": "Fabric API",
           "type": "FabricMod",
