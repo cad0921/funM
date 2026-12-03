@@ -338,6 +338,21 @@
           }
         },
         {
+          "id": "funm.files:config_cameraoverhaul_toml:1",
+          "name": "cameraoverhaul.toml",
+          "type": "File",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 6867,
+            "MD5": "c853b45eb37a046ad96b8573d37959d5",
+            "path": "config/cameraoverhaul.toml",
+            "url": "https://cad0921.github.io/funM/game/config/cameraoverhaul.toml"
+          }
+        },
+        {
           "id": "funm.files:shaderpacks_funm_backrooms_zip:1",
           "name": "funm-backrooms.zip",
           "type": "File",
