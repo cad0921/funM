@@ -4,8 +4,8 @@
   "servers": [
     {
       "id": "funM-26.3",
-      "name": "funM",
-      "description": "霓虹小遊戲伺服器",
+      "name": "無限假期",
+      "description": "Infinity Holiday 小遊戲伺服器",
       "icon": "",
       "version": "0.1.0",
       "address": "123.241.207.57:25565",
@@ -226,17 +226,17 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.192",
-          "name": "funM",
+          "id": "funm.mods:funm:1.1.193",
+          "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 59663264,
-            "MD5": "30e6a55bd6332259acbd3f4871ccc7be",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.192.jar"
+            "size": 59793289,
+            "MD5": "d598a48dc4e622b6fa29e679be612822",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.193.jar"
           }
         },
         {
