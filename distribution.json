@@ -93,7 +93,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 3337,
-                "MD5": "65d67c8fef8543eddd116491a48eeb1a",
+                "MD5": "42d4e19a5128895ad968ca269e8a8797",
                 "url": "https://cad0921.github.io/funM/versions/fabric-loader-0.20.1-26.3.json"
               }
             }
@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.226",
+          "id": "funm.mods:funm:1.1.227",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,9 +234,9 @@
             "def": true
           },
           "artifact": {
-            "size": 73602909,
-            "MD5": "df664619d06d2a2fcf3f5d0c07fd780c",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.226.jar"
+            "size": 73638020,
+            "MD5": "35bc358112330992b6a10b5229b7502b",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.227.jar"
           }
         },
         {
