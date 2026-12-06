@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.224",
+          "id": "funm.mods:funm:1.1.225",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,9 +234,9 @@
             "def": true
           },
           "artifact": {
-            "size": 73647300,
-            "MD5": "4ecee2267a00226453c197f1c250a228",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.224.jar"
+            "size": 73618884,
+            "MD5": "b158cd0acbebefc76b86d7d670f31940",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.225.jar"
           }
         },
         {
@@ -436,8 +436,8 @@
             "def": true
           },
           "artifact": {
-            "size": 3871281,
-            "MD5": "f3d185ab3c997c6f7f843471888ed44e",
+            "size": 3871279,
+            "MD5": "5330e685fa4d62039e2e4ecf523c19c1",
             "path": "shaderpacks/funm-lobby.zip",
             "url": "https://cad0921.github.io/funM/game/shaderpacks/funm-lobby.zip"
           }
