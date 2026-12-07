@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.245",
+          "id": "funm.mods:funm:1.1.246",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,9 +234,9 @@
             "def": true
           },
           "artifact": {
-            "size": 5563373,
-            "MD5": "7d1ec54c225b5170dc84c8a884bfdb55",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.245.jar"
+            "size": 5566225,
+            "MD5": "fb31e776e3499cecbad366498d4c5d05",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.246.jar"
           }
         },
         {
@@ -268,7 +268,7 @@
           }
         },
         {
-          "id": "funm.mods:funm_assets_font:69254bbda994",
+          "id": "funm.mods:funm_assets_font:4d415e1bb2e2",
           "name": "無限假期 美術資源（font）",
           "type": "FabricMod",
           "required": {
@@ -276,13 +276,13 @@
             "def": true
           },
           "artifact": {
-            "size": 2253241,
-            "MD5": "69254bbda99489b923aedaa396f65f1e",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_font-69254bbda994.jar"
+            "size": 2253237,
+            "MD5": "4d415e1bb2e2888b8d50e9df0425b5a9",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_font-4d415e1bb2e2.jar"
           }
         },
         {
-          "id": "funm.mods:funm_assets_gui:87da190da59b",
+          "id": "funm.mods:funm_assets_gui:698ad6c4739c",
           "name": "無限假期 美術資源（gui）",
           "type": "FabricMod",
           "required": {
@@ -290,9 +290,9 @@
             "def": true
           },
           "artifact": {
-            "size": 8562996,
-            "MD5": "87da190da59b625edf948b5236619c42",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_gui-87da190da59b.jar"
+            "size": 8534959,
+            "MD5": "698ad6c4739c94fa4eb32e2c9cd556ad",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_gui-698ad6c4739c.jar"
           }
         },
         {
