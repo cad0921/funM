@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.269",
+          "id": "funm.mods:funm:1.1.270",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,13 +234,13 @@
             "def": true
           },
           "artifact": {
-            "size": 5850918,
-            "MD5": "fb1c22c2e3b628bb47bac91fb2bb778a",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.269.jar"
+            "size": 5850990,
+            "MD5": "2959d56bbf3bb942429d882c8e768982",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.270.jar"
           }
         },
         {
-          "id": "funm.mods:funm_assets_art:f0f9e255bd85",
+          "id": "funm.mods:funm_assets_art:0e7924567554",
           "name": "無限假期 美術資源（art）",
           "type": "FabricMod",
           "required": {
@@ -248,9 +248,9 @@
             "def": true
           },
           "artifact": {
-            "size": 15436866,
-            "MD5": "f0f9e255bd8526cf1bc74c63cb419ff1",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_art-f0f9e255bd85.jar"
+            "size": 15475830,
+            "MD5": "0e79245675540aa8bc651dfc5893f4bd",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_art-0e7924567554.jar"
           }
         },
         {
@@ -268,7 +268,7 @@
           }
         },
         {
-          "id": "funm.mods:funm_assets_font:04f9bc17f9ad",
+          "id": "funm.mods:funm_assets_font:dea172ec951f",
           "name": "無限假期 美術資源（font）",
           "type": "FabricMod",
           "required": {
@@ -276,9 +276,9 @@
             "def": true
           },
           "artifact": {
-            "size": 2278773,
-            "MD5": "04f9bc17f9ad22671ca9fd94fbb686d0",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_font-04f9bc17f9ad.jar"
+            "size": 2279156,
+            "MD5": "dea172ec951f752ddf37198293112e26",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_font-dea172ec951f.jar"
           }
         },
         {
