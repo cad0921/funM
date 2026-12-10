@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.276",
+          "id": "funm.mods:funm:1.1.277",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,9 +234,9 @@
             "def": true
           },
           "artifact": {
-            "size": 5923213,
-            "MD5": "688d4fd7def396e4c908e1e5a3d0445c",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.276.jar"
+            "size": 5923223,
+            "MD5": "f382c4e5796727fb7674028d0aa8ce69",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.277.jar"
           }
         },
         {
