@@ -352,20 +352,6 @@
           }
         },
         {
-          "id": "funm.mods:resort_market:1.0.0",
-          "name": "funM Resort Market",
-          "type": "FabricMod",
-          "required": {
-            "value": true,
-            "def": true
-          },
-          "artifact": {
-            "size": 428422,
-            "MD5": "b8f36046195121faf8115db94a9e6c9b",
-            "url": "https://cad0921.github.io/funM/mods/resort_market-1.0.0.jar"
-          }
-        },
-        {
           "id": "funm.mods:sodium:0.9.2-mc26.3",
           "name": "Sodium",
           "type": "FabricMod",
