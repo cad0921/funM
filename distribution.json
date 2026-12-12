@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.286",
+          "id": "funm.mods:funm:1.1.288",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,13 +234,13 @@
             "def": true
           },
           "artifact": {
-            "size": 6001307,
-            "MD5": "c2c60370b1caf8bb10c6e25b4c2c506a",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.286.jar"
+            "size": 6012914,
+            "MD5": "dabc9ff33eb6e063d70b246c832e2d67",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.288.jar"
           }
         },
         {
-          "id": "funm.mods:funm_assets_art:9e7c2444b4f6",
+          "id": "funm.mods:funm_assets_art:cbc0bf6d88e6",
           "name": "無限假期 美術資源（art）",
           "type": "FabricMod",
           "required": {
@@ -248,9 +248,9 @@
             "def": true
           },
           "artifact": {
-            "size": 15847541,
-            "MD5": "9e7c2444b4f6255ba8a7e10172dd2ae3",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_art-9e7c2444b4f6.jar"
+            "size": 16410103,
+            "MD5": "cbc0bf6d88e62033ad6bc5b22dbee6a4",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_art-cbc0bf6d88e6.jar"
           }
         },
         {
@@ -349,6 +349,20 @@
             "size": 1866974,
             "MD5": "7684c59940a90fe468cd8da8e5024f39",
             "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/bznXVEiI/notenoughanimations-fabric-1.12.7-mc26.3.jar"
+          }
+        },
+        {
+          "id": "funm.mods:resort_market:1.0.0",
+          "name": "funM Resort Market",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 428422,
+            "MD5": "b8f36046195121faf8115db94a9e6c9b",
+            "url": "https://cad0921.github.io/funM/mods/resort_market-1.0.0.jar"
           }
         },
         {
