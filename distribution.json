@@ -93,7 +93,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 3337,
-                "MD5": "aff42823f988a0c86cc690fcfc9899f7",
+                "MD5": "389457fd8b455c4cf1f61b0794dcdc7f",
                 "url": "https://cad0921.github.io/funM/versions/fabric-loader-0.20.1-26.3.json"
               }
             }
@@ -226,7 +226,7 @@
           }
         },
         {
-          "id": "funm.mods:funm:1.1.288",
+          "id": "funm.mods:funm:1.1.289",
           "name": "無限假期 Infinity Holiday",
           "type": "FabricMod",
           "required": {
@@ -234,13 +234,13 @@
             "def": true
           },
           "artifact": {
-            "size": 6012914,
-            "MD5": "dabc9ff33eb6e063d70b246c832e2d67",
-            "url": "https://cad0921.github.io/funM/mods/funm-1.1.288.jar"
+            "size": 6204787,
+            "MD5": "2b24dd2438497741fd81cedd45ac3815",
+            "url": "https://cad0921.github.io/funM/mods/funm-1.1.289.jar"
           }
         },
         {
-          "id": "funm.mods:funm_assets_art:cbc0bf6d88e6",
+          "id": "funm.mods:funm_assets_art:5d1f3b6d3220",
           "name": "無限假期 美術資源（art）",
           "type": "FabricMod",
           "required": {
@@ -248,9 +248,9 @@
             "def": true
           },
           "artifact": {
-            "size": 16410103,
-            "MD5": "cbc0bf6d88e62033ad6bc5b22dbee6a4",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_art-cbc0bf6d88e6.jar"
+            "size": 16639741,
+            "MD5": "5d1f3b6d32207fdf7c7aa7aaeedebf8f",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_art-5d1f3b6d3220.jar"
           }
         },
         {
@@ -282,7 +282,7 @@
           }
         },
         {
-          "id": "funm.mods:funm_assets_gui:f8e4260a48c1",
+          "id": "funm.mods:funm_assets_gui:3a28ee932cd3",
           "name": "無限假期 美術資源（gui）",
           "type": "FabricMod",
           "required": {
@@ -290,9 +290,9 @@
             "def": true
           },
           "artifact": {
-            "size": 8810469,
-            "MD5": "f8e4260a48c12437bef4aea109821bce",
-            "url": "https://cad0921.github.io/funM/mods/funm_assets_gui-f8e4260a48c1.jar"
+            "size": 9865725,
+            "MD5": "3a28ee932cd3171d7f2d5fe924d60191",
+            "url": "https://cad0921.github.io/funM/mods/funm_assets_gui-3a28ee932cd3.jar"
           }
         },
         {
